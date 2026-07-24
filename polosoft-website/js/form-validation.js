@@ -1,0 +1,6 @@
+(() => {
+  const form=document.querySelector('[data-contact-form]'); if(!form)return;
+  const validate=field=>{let msg='';if(field.required&&!field.value.trim())msg='This field is required.';else if(field.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value))msg='Enter a valid work email.';else if(field.name==='phone'&&field.value&&!/^[+\d\s()-]{7,20}$/.test(field.value))msg='Enter a valid phone number.';const error=field.closest('.field')?.querySelector('.error');field.classList.toggle('invalid',!!msg);field.setAttribute('aria-invalid',String(!!msg));if(error)error.textContent=msg;return !msg};
+  form.addEventListener('blur',e=>e.target.matches('input,select,textarea')&&validate(e.target),true);
+  form.addEventListener('submit',e=>{e.preventDefault();const ok=[...form.querySelectorAll('input,select,textarea')].every(validate);if(!ok){form.querySelector('.invalid')?.focus();return}const btn=form.querySelector('[type=submit]'),status=form.querySelector('.form-status');btn.disabled=true;btn.textContent='Preparing request…';setTimeout(()=>{status.textContent='Thank you. Your request has been validated. This demo does not transmit data.';status.classList.add('show');form.reset();btn.disabled=false;btn.textContent='Send requirement'},650)});
+})();
