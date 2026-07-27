@@ -277,3 +277,75 @@
   .industry-card{min-height:370px}
   .industry-visual{height:205px}
 }
+
+/* Compact transition into and out of the business-outcomes section. */
+.ecosystem+.industries{padding-bottom:42px}
+.industries+.section{padding-top:28px;padding-bottom:42px}
+
+@media(max-width:800px){
+  .ecosystem+.industries{padding-bottom:34px}
+  .industries+.section{padding-top:26px;padding-bottom:34px}
+}
+
+/* Compact spacing for the global-delivery metrics section. */
+.industries+.section+.metrics{padding-top:28px;padding-bottom:42px}
+
+@media(max-width:800px){
+  .industries+.section+.metrics{padding-top:26px;padding-bottom:34px}
+}
+
+/* Compact spacing for the delivery-model section. */
+.metrics+.section{padding-top:28px;padding-bottom:42px}
+
+@media(max-width:800px){
+  .metrics+.section{padding-top:26px;padding-bottom:34px}
+}
+
+/* Compact spacing for the selected-impact section. */
+.metrics+.section+.section{padding-top:28px;padding-bottom:42px}
+
+@media(max-width:800px){
+  .metrics+.section+.section{padding-top:26px;padding-bottom:34px}
+}
+
+/* Compact spacing for the recognition section. */
+.section.awards{padding-top:28px;padding-bottom:42px}
+
+@media(max-width:800px){
+  .section.awards{padding-top:26px;padding-bottom:34px}
+}
+
+/* Compact spacing for the standards section. */
+.certs{padding-top:28px;padding-bottom:42px}
+
+@media(max-width:800px){
+  .certs{padding-top:26px;padding-bottom:34px}
+}
+
+/* Compact spacing for the client-perspective section. */
+.certs+.section{padding-top:28px;padding-bottom:42px}
+
+@media(max-width:800px){
+  .certs+.section{padding-top:26px;padding-bottom:34px}
+}
+
+/* Compact spacing for the final engineering-requirement CTA. */
+.certs+.section+.cta{padding-top:28px;padding-bottom:42px}
+
+.operations-art{position:relative;overflow:hidden;padding:42px 24px 24px;isolation:isolate}
+.operations-art:before{content:'';position:absolute;z-index:0;inset:12% 8%;background:radial-gradient(circle at 52% 58%,rgba(0,216,232,.2),rgba(55,189,248,.07) 38%,transparent 67%);filter:blur(18px)}
+.operations-art:after{content:'GLOBAL DELIVERY  /  COLLABORATIVE ENGINEERING';position:absolute;z-index:3;left:24px;top:20px;font:700 9px 'IBM Plex Mono';letter-spacing:.13em;color:#7ee8ec}
+.global-delivery-canvas{position:relative;z-index:2;display:block;width:100%;max-width:100%;height:auto;max-height:100%;margin:auto;object-fit:contain;translate:0;filter:drop-shadow(0 22px 24px rgba(0,0,0,.28))}
+.operations-art:has(.global-delivery-photo){min-height:0;aspect-ratio:4/3;padding:0;background:#06172f;align-self:start;margin-top:194px}
+.operations-art:has(.global-delivery-photo):before,.operations-art:has(.global-delivery-photo):after{display:none}
+.global-delivery-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:27px;transition:transform .6s var(--ease)}
+.operations-art:hover .global-delivery-photo{transform:scale(1.018)}
+
+@media(max-width:800px){
+  .certs+.section+.cta{padding-top:26px;padding-bottom:34px}
+  .operations-art{padding:42px 16px 18px}
+  .operations-art:after{left:18px}
+  .global-delivery-canvas{width:100%;max-width:100%;translate:0}
+  .operations-art:has(.global-delivery-photo){aspect-ratio:16/10;padding:0;margin-top:0}
+  .global-delivery-photo{border-radius:22px}
+}
