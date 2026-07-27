@@ -428,34 +428,59 @@
         </section>
         <section class="section">
             <div class="container">
-                <header class="section-head reveal"><span class="eyebrow">Delivery model</span>
-                    <h2>From Requirement to Reliable Delivery</h2>
-                </header>
-                <div class="process">
+                <div class="delivery-intro">
+                    <header class="section-head reveal"><span class="eyebrow">Delivery model</span>
+                        <h2>From Requirement to Reliable Delivery</h2>
+                        <p>A structured, collaborative approach that ensures clarity, quality and measurable outcomes at every step.</p>
+                    </header>
+                    <div class="delivery-target reveal" aria-hidden="true">
+                        <img class="chroma-source" src="assets/images/delivery-target-source.png" alt="" hidden>
+                        <canvas class="chroma-canvas delivery-target-canvas"></canvas>
+                    </div>
+                </div>
+                <div class="process delivery-process">
+                    <svg class="process-wave" viewBox="0 0 1200 92" preserveAspectRatio="none" aria-hidden="true">
+                        <path class="process-wave-soft" d="M10 45 C90 2 135 85 210 47 S330 7 410 48 S535 88 610 44 S730 4 810 48 S930 88 1010 44 S1125 2 1190 47" />
+                        <path class="process-wave-main" d="M10 45 C90 2 135 85 210 47 S330 7 410 48 S535 88 610 44 S730 4 810 48 S930 88 1010 44 S1125 2 1190 47" />
+                    </svg>
                     <article class="step reveal"><span class="step-num">01</span>
+                        <span class="step-icon"><i data-lucide="search"></i></span>
                         <h3>Discover</h3>
                         <p>Understand business, engineering and operational requirements.</p>
                     </article>
                     <article class="step reveal"><span class="step-num">02</span>
+                        <span class="step-icon"><i data-lucide="clipboard-check"></i></span>
                         <h3>Assess</h3>
                         <p>Review data, systems, field conditions and constraints.</p>
                     </article>
                     <article class="step reveal"><span class="step-num">03</span>
+                        <span class="step-icon"><i data-lucide="pencil-ruler"></i></span>
                         <h3>Design</h3>
                         <p>Build technical, engineering and digital solution plans.</p>
                     </article>
                     <article class="step reveal"><span class="step-num">04</span>
+                        <span class="step-icon"><i data-lucide="settings"></i></span>
                         <h3>Deliver</h3>
                         <p>Execute with multidisciplinary teams and controlled processes.</p>
                     </article>
                     <article class="step reveal"><span class="step-num">05</span>
+                        <span class="step-icon"><i data-lucide="shield-check"></i></span>
                         <h3>Validate</h3>
                         <p>Perform quality checks, testing and engineering validation.</p>
                     </article>
                     <article class="step reveal"><span class="step-num">06</span>
+                        <span class="step-icon"><i data-lucide="chart-no-axes-combined"></i></span>
                         <h3>Optimize</h3>
                         <p>Improve performance, workflows and long-term outcomes.</p>
                     </article>
+                </div>
+                <div class="delivery-values reveal">
+                    <div><i data-lucide="target"></i><span>Outcome<br>Focused</span></div>
+                    <div><i data-lucide="users"></i><span>Collaborative<br>Approach</span></div>
+                    <div><i data-lucide="shield-check"></i><span>Quality &amp; Risk<br>Assured</span></div>
+                    <div><i data-lucide="clock-3"></i><span>On Time,<br>Every Time</span></div>
+                    <div><i data-lucide="chart-no-axes-combined"></i><span>Measurable<br>Results</span></div>
+                    <div><i data-lucide="infinity"></i><span>Continuous<br>Improvement</span></div>
                 </div>
             </div>
         </section>
@@ -466,7 +491,7 @@
                 </header>
                 <div class="case-grid">
                     <article class="case reveal">
-                        <div class="case-top"><i data-lucide="radio-tower"></i></div>
+                        <div class="case-top"><img src="assets/images/impact-telecom-fibre-hd.png" alt="3D telecom fibre network connecting buildings, towers and distribution infrastructure" width="1692" height="929" loading="lazy" decoding="async"></div>
                         <div class="tags"><span class="tag">FTTH</span><span class="tag">GIS</span><span
                                 class="tag">FIBRE</span></div>
                         <h3>Telecom Fibre Network Design</h3>
@@ -475,7 +500,7 @@
                         <div class="case-impact">Impact: fewer design revisions →</div>
                     </article>
                     <article class="case reveal">
-                        <div class="case-top"><i data-lucide="scan-line"></i></div>
+                        <div class="case-top"><img src="assets/images/impact-lidar-utility-hd.png" alt="LiDAR scanning and classifying terrain, power lines and underground utility infrastructure" width="1692" height="929" loading="lazy" decoding="async"></div>
                         <div class="tags"><span class="tag">LIDAR</span><span class="tag">POINT CLOUD</span><span
                                 class="tag">UTILITIES</span></div>
                         <h3>LiDAR Utility Classification</h3>
@@ -483,7 +508,7 @@
                         <div class="case-impact">Impact: decision-ready spatial data →</div>
                     </article>
                     <article class="case reveal">
-                        <div class="case-top"><i data-lucide="cloud-cog"></i></div>
+                        <div class="case-top"><img src="assets/images/impact-digital-operations-hd.png" alt="Connected digital operations platform integrating cloud, analytics, automation and industrial data" width="1692" height="929" loading="lazy" decoding="async"></div>
                         <div class="tags"><span class="tag">CLOUD</span><span class="tag">AUTOMATION</span><span
                                 class="tag">SOFTWARE</span></div>
                         <h3>Digital Operations Platform</h3>
@@ -498,45 +523,122 @@
                 <header class="section-head reveal"><span class="eyebrow">Recognition</span>
                     <h2>Recognition Built on Delivery Excellence</h2>
                 </header>
-                <div class="timeline">
-                    <article class="award reveal">
-                        <div class="award-icon">✦</div>
-                        <p class="year">RECOGNITION</p>
+                <div class="recognition-showcase reveal">
+                    <article class="recognition-item">
+                        <div class="recognition-image"><img src="assets/images/technologysabha.webp" alt="Polosoft receiving Technology Sabha recognition" loading="lazy" decoding="async"></div>
+                        <span>Recognition</span>
                         <h3>Technology Sabha</h3>
-                        <p>Technology and digital delivery recognition.</p>
                     </article>
-                    <article class="award reveal">
-                        <div class="award-icon">◆</div>
-                        <p class="year">GLOBAL</p>
+                    <article class="recognition-item">
+                        <div class="recognition-image"><img src="assets/images/globalawards.webp" alt="Global Awards certificate presented to Polosoft Technologies" loading="lazy" decoding="async"></div>
+                        <span>Global</span>
                         <h3>Global Awards</h3>
-                        <p>Recognition across international delivery programs.</p>
                     </article>
-                    <article class="award reveal">
-                        <div class="award-icon">★</div>
-                        <p class="year">EXPORT</p>
+                    <div class="recognition-trophy" aria-label="Awards and recognition trophy">
+                        <span class="trophy-rays" aria-hidden="true"></span>
+                        <img src="assets/images/trophy.webp" alt="STPI Export Awards trophy" loading="lazy" decoding="async">
+                        <strong>Awards &amp; Recognition</strong>
+                    </div>
+                    <article class="recognition-item">
+                        <div class="recognition-image"><img src="assets/images/stpiexportawards.webp" alt="STPI Export Awards certificate presented to Polosoft Technologies" loading="lazy" decoding="async"></div>
+                        <span>Export</span>
                         <h3>STPI Export Awards</h3>
-                        <p>Export performance and technology services recognition.</p>
                     </article>
-                    <article class="award reveal">
-                        <div class="award-icon">◇</div>
-                        <p class="year">MEMBERSHIP</p>
+                    <article class="recognition-item">
+                        <div class="recognition-image"><img src="assets/images/nasscom.webp" alt="NASSCOM certificate of membership for Polosoft Technologies" loading="lazy" decoding="async"></div>
+                        <span>Membership</span>
                         <h3>NASSCOM</h3>
-                        <p>Technology industry membership and ecosystem participation.</p>
                     </article>
                 </div>
             </div>
         </section>
         <section class="certs">
             <div class="container">
-                <header class="section-head"><span class="eyebrow">Standards</span>
-                    <h2>Quality, Security and Process Standards You Can Trust</h2>
-                </header>
-                <div class="cert-grid">
-                    <div class="cert"><strong>CMMI Level 3</strong><span>Defined and managed delivery processes.</span>
+                <div class="standards-intro">
+                    <header class="section-head"><span class="eyebrow">Standards</span>
+                        <h2>Quality, Security and Process Standards You Can Trust</h2>
+                        <p>We adhere to globally recognized standards and best practices to deliver secure, reliable and high-quality solutions.</p>
+                    </header>
+                    <div class="standards-art" aria-hidden="true">
+                        <img class="chroma-source" src="assets/images/standards-shield-source.png" alt="" hidden>
+                        <canvas class="chroma-canvas standards-shield-canvas"></canvas>
                     </div>
-                    <div class="cert"><strong>ISO 9001:2015</strong><span>Quality management systems.</span></div>
-                    <div class="cert"><strong>ISO 27001:2022</strong><span>Information security management.</span></div>
-                    <div class="cert"><strong>NASSCOM Member</strong><span>Technology industry ecosystem.</span></div>
+                </div>
+                <div class="cert-grid standards-cert-grid">
+                    <div class="cert cert-featured">
+                        <div class="cert-logo cert-logo-dark"><img src="assets/images/cmmi-level-logo.png" alt="CMMI Level 3" loading="lazy" decoding="async"></div>
+                        <div class="cert-copy"><strong>CMMI Level 3</strong><span>Defined and managed delivery processes.</span></div>
+                    </div>
+                    <div class="cert">
+                        <div class="cert-logo"><img src="assets/images/iso-9001.webp" alt="ISO 9001:2015 Certified" loading="lazy" decoding="async"></div>
+                        <div class="cert-copy"><strong>ISO 9001:2015</strong><span>Quality management systems.</span></div>
+                    </div>
+                    <div class="cert">
+                        <div class="cert-logo"><img src="assets/images/iso-27001.webp" alt="ISO 27001:2022 Certified" loading="lazy" decoding="async"></div>
+                        <div class="cert-copy"><strong>ISO 27001:2022</strong><span>Information security management.</span></div>
+                    </div>
+                    <div class="cert">
+                        <div class="cert-logo"><img src="assets/images/nasscoms.png" alt="NASSCOM Certified Member" loading="lazy" decoding="async"></div>
+                        <div class="cert-copy"><strong>NASSCOM Member</strong><span>Technology industry ecosystem.</span></div>
+                    </div>
+                </div>
+                <div class="standards-values">
+                    <div><i data-lucide="shield-check"></i><span>Global Standards<br>We Follow</span></div>
+                    <div><i data-lucide="lock-keyhole"></i><span>Security &amp; Compliance<br>Assured</span></div>
+                    <div><i data-lucide="badge-check"></i><span>Quality &amp; Process<br>Excellence</span></div>
+                    <div><i data-lucide="chart-no-axes-combined"></i><span>Continuous<br>Improvement</span></div>
+                </div>
+            </div>
+        </section>
+        <section class="products-showcase section" id="products">
+            <div class="container">
+                <header class="section-head products-head reveal"><span class="eyebrow">Our products</span>
+                    <h2>Purpose-Built Platforms for Digital Growth and Network Intelligence</h2>
+                    <p>Two focused products designed to simplify complex operations, accelerate decisions and create measurable business value.</p>
+                </header>
+                <div class="product-grid">
+                    <article class="product-card product-card-bright reveal" data-product="bright">
+                        <span class="product-index">01 / DIGITAL COMMERCE</span>
+                        <div class="product-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <div class="product-logo-wrap">
+                            <img src="assets/images/brightdirectory.png" alt="Bright Directories" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-copy">
+                            <p class="product-kicker">Launch. Monetize. Grow.</p>
+                            <h3>Build and Scale Your Directory Business</h3>
+                            <p>An all-in-one no-code platform for professional directories, membership websites, ecommerce, city guides and niche communities.</p>
+                            <div class="product-features"><span>20+ Modules</span><span>SEO Ready</span><span>Built-in Monetization</span></div>
+                            <a class="product-link" href="https://www.brightdirectories.com/" target="_blank" rel="noopener noreferrer">Explore Bright Directories <i data-lucide="arrow-up-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="product-card product-card-telesec reveal" data-product="telesec">
+                        <span class="product-index">02 / NETWORK INTELLIGENCE</span>
+                        <div class="product-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <div class="product-logo-wrap">
+                            <img src="assets/images/telesec-logo.png" alt="TeleSecAI" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-copy">
+                            <p class="product-kicker">The Network AI Infrastructure Platform</p>
+                            <h3>Transform Telecom Networks into Intelligent Systems</h3>
+                            <p>AI-powered observability, threat and fraud detection, root-cause intelligence and automated response for modern telecom operations.</p>
+                            <div class="product-features"><span>AI Observability</span><span>Autonomous RCA</span><span>Predictive Operations</span></div>
+                            <a class="product-link" href="https://telesecai.com/" target="_blank" rel="noopener noreferrer">Explore TeleSecAI <i data-lucide="arrow-up-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="product-card product-card-hrms reveal" data-product="hrms">
+                        <span class="product-index">03 / WORKFORCE INTELLIGENCE</span>
+                        <div class="product-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <div class="product-logo-wrap">
+                            <img src="assets/images/telesec-logo.png" alt="Polosoft HRMS" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-copy">
+                            <p class="product-kicker">Connected People Operations</p>
+                            <h3>Polosoft HRMS</h3>
+                            <p>A unified workspace designed to simplify everyday workforce administration and create a clearer employee experience.</p>
+                            <div class="product-features"><span>People Operations</span><span>Workforce Visibility</span><span>Connected Workflows</span></div>
+                            <a class="product-link" href="https://erp.polosoftech.com/app/home" target="_blank" rel="noopener noreferrer">Explore Polosoft HRMS <i data-lucide="arrow-up-right"></i></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -545,13 +647,50 @@
                 <header class="section-head reveal"><span class="eyebrow">Client perspective</span>
                     <h2>Trusted by Teams Managing Complex Engineering Programs</h2>
                 </header>
-                <article class="testimonial reveal"><span class="placeholder">PLACEHOLDER TESTIMONIAL — REPLACE BEFORE
-                        PUBLISHING</span>
-                    <p class="quote">“Polosoft’s team brought structure to a complex engineering workflow, connecting
-                        field information, design production and quality review in a way that improved delivery
-                        visibility.”</p><strong>Client representative placeholder</strong>
-                    <p>Program Director · Global Infrastructure Company · Telecom</p>
-                </article>
+                <div class="testimonial-carousel reveal" aria-label="Sample client perspectives">
+                    <div class="testimonial-track">
+                        <article class="testimonial testimonial-slide active">
+                            <div class="client-profile"><div class="testimonial-logo client-portrait"><img src="assets/images/client-daniel-brooks.png" alt="Fictional portrait of Daniel Brooks" loading="lazy" decoding="async"></div></div>
+                            <div><span class="placeholder">SAMPLE TESTIMONIAL — REPLACE BEFORE PUBLISHING</span>
+                                <p class="quote">“Polosoft brought structure to a complex engineering workflow, connecting field information, design production and quality review with far greater visibility.”</p>
+                                <strong>Daniel Brooks</strong><p>Program Director · Northstar Infrastructure Group · Canada</p>
+                            </div>
+                        </article>
+                        <article class="testimonial testimonial-slide">
+                            <div class="client-profile"><div class="testimonial-logo client-portrait"><img src="assets/images/client-emily-carter.png" alt="Fictional portrait of Emily Carter" loading="lazy" decoding="async"></div></div>
+                            <div><span class="placeholder">SAMPLE TESTIMONIAL — REPLACE BEFORE PUBLISHING</span>
+                                <p class="quote">“The team translated fragmented network data into a clear delivery plan and maintained consistent communication from assessment through final handover.”</p>
+                                <strong>Emily Carter</strong><p>Network Delivery Lead · Meridian Communications · United Kingdom</p>
+                            </div>
+                        </article>
+                        <article class="testimonial testimonial-slide">
+                            <div class="client-profile"><div class="testimonial-logo client-portrait"><img src="assets/images/client-markus-weber.png" alt="Fictional portrait of Markus Weber" loading="lazy" decoding="async"></div></div>
+                            <div><span class="placeholder">SAMPLE TESTIMONIAL — REPLACE BEFORE PUBLISHING</span>
+                                <p class="quote">“Their engineering specialists understood the operational constraints quickly and gave our internal teams dependable, decision-ready outputs.”</p>
+                                <strong>Markus Weber</strong><p>Engineering Manager · Rheinbridge Systems · Germany</p>
+                            </div>
+                        </article>
+                        <article class="testimonial testimonial-slide">
+                            <div class="client-profile"><div class="testimonial-logo client-portrait"><img src="assets/images/client-mei-lin-tan.png" alt="Fictional portrait of Mei Lin Tan" loading="lazy" decoding="async"></div></div>
+                            <div><span class="placeholder">SAMPLE TESTIMONIAL — REPLACE BEFORE PUBLISHING</span>
+                                <p class="quote">“Polosoft combined GIS, engineering and quality controls into one coordinated process, helping us reduce revisions and improve project confidence.”</p>
+                                <strong>Mei Lin Tan</strong><p>Operations Director · Pacific Grid Analytics · Singapore</p>
+                            </div>
+                        </article>
+                        <article class="testimonial testimonial-slide">
+                            <div class="client-profile"><div class="testimonial-logo client-portrait"><img src="assets/images/client-michael-reynolds.png" alt="Fictional portrait of Michael Reynolds" loading="lazy" decoding="async"></div></div>
+                            <div><span class="placeholder">SAMPLE TESTIMONIAL — REPLACE BEFORE PUBLISHING</span>
+                                <p class="quote">“The delivery model was transparent, responsive and technically disciplined, giving stakeholders a clearer view of progress, risk and next actions.”</p>
+                                <strong>Michael Reynolds</strong><p>Technology Program Manager · SummitCore Enterprises · United States</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="testimonial-controls">
+                        <button class="testimonial-prev" type="button" aria-label="Previous testimonial">←</button>
+                        <div class="testimonial-dots" aria-label="Choose testimonial"></div>
+                        <button class="testimonial-next" type="button" aria-label="Next testimonial">→</button>
+                    </div>
+                </div>
             </div>
         </section>
         <section class="cta">

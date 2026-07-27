@@ -16,5 +16,30 @@
   qsa('.cap-tab').forEach(btn=>btn.addEventListener('click',()=>{qsa('.cap-tab').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-selected',String(b===btn))});const key=btn.dataset.cap, list=qs('.service-list');qsa('[data-cap-visual]').forEach(visual=>visual.classList.toggle('active',visual.dataset.capVisual===key));if(list){list.innerHTML=data[key].map((x,n)=>`<li><i data-lucide="${capIcons[key][n]||'circle-dot'}"></i><span>${x}</span></li>`).join('');qs('.cap-content h3').textContent=btn.textContent.trim()+' capabilities';if(window.lucide)lucide.createIcons();}}));
   const eco={telecom:['FTTH / FTTX design','Pole loading analysis','Construction packages'],gis:['Utility mapping','Spatial data engineering','Mobile GIS'],lidar:['Point-cloud classification','Powerline modelling','Terrain intelligence'],design:['CAD production','Industrial engineering','Rail design'],software:['AI workflow automation','Cloud platforms','API integration'],managed:['Dedicated teams','Quality-controlled delivery','Operational support']};
   qsa('.eco-node').forEach(n=>n.addEventListener('click',()=>{qsa('.eco-node').forEach(x=>x.classList.toggle('active',x===n));qs('.eco-info h3').textContent=n.textContent;qs('.eco-info ul').innerHTML=eco[n.dataset.eco].map(x=>`<li>${x}</li>`).join('')}));
+  const productStage=qs('.product-grid');
+  if(productStage){
+    productStage.dataset.active='telesec';
+    let productRotationLocked=false;
+    qsa('[data-product]',productStage).forEach(card=>{
+      const activate=()=>{
+        if(productRotationLocked||productStage.dataset.active===card.dataset.product)return;
+        productRotationLocked=true;
+        productStage.dataset.active=card.dataset.product;
+        productStage.classList.add('is-rotating');
+        setTimeout(()=>{productRotationLocked=false;productStage.classList.remove('is-rotating')},760);
+      };
+      card.addEventListener('pointerenter',activate);
+      card.addEventListener('focusin',activate);
+    });
+  }
+  const testimonialSlides=qsa('.testimonial-slide');
+  if(testimonialSlides.length){
+    const dots=qs('.testimonial-dots');let testimonialIndex=0;
+    testimonialSlides.forEach((_,index)=>{const dot=document.createElement('button');dot.type='button';dot.setAttribute('aria-label',`Show testimonial ${index+1}`);dot.addEventListener('click',()=>showTestimonial(index));dots?.append(dot)});
+    const showTestimonial=index=>{testimonialIndex=(index+testimonialSlides.length)%testimonialSlides.length;testimonialSlides.forEach((slide,i)=>slide.classList.toggle('active',i===testimonialIndex));qsa('button',dots).forEach((dot,i)=>dot.classList.toggle('active',i===testimonialIndex))};
+    qs('.testimonial-prev')?.addEventListener('click',()=>showTestimonial(testimonialIndex-1));
+    qs('.testimonial-next')?.addEventListener('click',()=>showTestimonial(testimonialIndex+1));
+    showTestimonial(0);
+  }
   if(window.lucide) lucide.createIcons();
 })();

@@ -1,7 +1,7 @@
 (() => {
   const slides=[...document.querySelectorAll('.hero-slide')],bars=[...document.querySelectorAll('.hero-bar')];if(!slides.length)return;let i=0,timer,paused=false;
   const show=n=>{i=(n+slides.length)%slides.length;slides.forEach((s,x)=>{s.classList.toggle('active',x===i);s.setAttribute('aria-hidden',String(x!==i))});bars.forEach((b,x)=>{b.classList.toggle('active',x===i);b.setAttribute('aria-current',String(x===i))});document.querySelector('.hero-status').textContent=`Slide ${i+1} of ${slides.length}`};
-  const start=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>!paused&&show(i+1),6000)};
+  const start=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>!paused&&show(i+1),5000)};
   document.querySelector('.hero-next')?.addEventListener('click',()=>{show(i+1);start()});document.querySelector('.hero-prev')?.addEventListener('click',()=>{show(i-1);start()});bars.forEach((b,x)=>b.addEventListener('click',()=>{show(x);start()}));
   const hero=document.querySelector('.hero');hero?.addEventListener('mouseenter',()=>paused=true);hero?.addEventListener('mouseleave',()=>paused=false);hero?.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
   let sx=0;hero?.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});hero?.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(i+(d<0?1:-1))},{passive:true});show(0);start();
