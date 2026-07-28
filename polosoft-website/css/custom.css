@@ -729,7 +729,11 @@
 }
 
 /* Keep every desktop navigation label on one shared centerline. */
-.hero-bar.active:after{transition-duration:5s}
+.hero-bar.active:after{transition-duration:4s}
+.hero-reveal-word{display:inline-block;white-space:nowrap}
+.hero-reveal-char{display:inline-block;opacity:0;transform:translateY(8px);filter:blur(3px);animation:heroCharacterReveal .32s ease-out forwards;animation-delay:calc(var(--char-index) * .045s)}
+@keyframes heroCharacterReveal{to{opacity:1;transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){.hero-reveal-char{opacity:1;transform:none;filter:none;animation:none}}
 .desktop-nav .nav-item{display:flex;align-items:center;height:46px}
 .desktop-nav .nav-trigger,.desktop-nav .nav-link{display:inline-flex;align-items:center;justify-content:center;height:46px;min-height:46px;line-height:1;vertical-align:middle}
 
@@ -795,4 +799,37 @@
   .delivery-values{margin-top:12px;padding:9px 8px}
   .delivery-values>div{min-height:44px;padding:0 10px;gap:9px;font-size:11.5px}
   .delivery-values svg{width:28px;height:28px}
+}
+
+/* Compact trusted-logo height without changing its carousel behavior. */
+@media(min-width:801px){
+  .hero+.logos{padding:40px 0 42px}
+  .hero+.logos .logos-title{margin-bottom:6px}
+  .hero+.logos .ticker{padding:0}
+  .hero+.logos .logo-word,.hero+.logos .logo-word:hover{height:58px}
+}
+
+/* Use one consistent visual treatment across all standards cards. */
+.standards-cert-grid .cert-logo-dark{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.standards-cert-grid .cert-logo-dark img{filter:none}
+.standards-cert-grid .cert:nth-child(2):after,
+.standards-cert-grid .cert:nth-child(3):after{background:linear-gradient(90deg,#00aee9,#00f0dc)}
+
+/* Preserve tab switching while keeping each capability image fully visible on mobile. */
+@media(max-width:520px){
+  .cap-art{padding-inline:16px}
+  .cap-platform-canvas{width:96%;max-width:96%;height:auto;margin:4px auto -10px;object-fit:contain;translate:-2.5% 0}
+  .cap-visual{display:none}
+  .cap-visual.active{display:block}
+
+  .delivery-values>div{
+    display:grid;
+    grid-template-columns:32px minmax(0,112px);
+    justify-content:center;
+    align-items:center;
+    column-gap:10px;
+    text-align:left;
+  }
+  .delivery-values>div svg{justify-self:center}
+  .delivery-values>div span{justify-self:start}
 }
