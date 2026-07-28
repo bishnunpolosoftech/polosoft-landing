@@ -833,3 +833,15 @@
   .delivery-values>div svg{justify-self:center}
   .delivery-values>div span{justify-self:start}
 }
+
+/* Balance hero artwork specifically for 1600x900-class desktop viewports. */
+@media(min-width:1500px) and (max-width:1700px) and (min-height:700px) and (max-height:850px){
+  .hero-visual{translate:0 0;max-height:66vh}
+  .hero-canvas{max-width:136%;max-height:64vh;scale:1.08;transform-origin:center center}
+}
+
+/* Consistent hero artwork proportions across all desktop resolutions. */
+@media(min-width:1001px){
+  .hero-visual{translate:0 0;max-height:68vh;overflow:visible}
+  .hero-canvas{width:100%;max-width:820px;max-height:66vh;height:auto;scale:1.08;object-fit:contain;transform-origin:center center}
+}
