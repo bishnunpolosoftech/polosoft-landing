@@ -3,6 +3,26 @@
   const header=qs('.site-header'), back=qs('.back-top');
   const onScroll=()=>{const y=scrollY>28;header?.classList.toggle('scrolled',y);back?.classList.toggle('show',scrollY>600)};
   addEventListener('scroll',onScroll,{passive:true});onScroll();back?.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+  const capabilityFocus=qs('.capabilities-focus-section');
+  if(capabilityFocus){
+    let capabilityFocusFrame=0;
+    const updateCapabilityFocus=()=>{
+      capabilityFocusFrame=0;
+      const action=qs('.cap-intro-actions',capabilityFocus),nextSection=qs('#products'),vh=innerHeight;
+      const actionTop=(action||capabilityFocus).getBoundingClientRect().top+scrollY;
+      const nextTop=(nextSection||capabilityFocus).getBoundingClientRect().top+scrollY;
+      const start=actionTop-vh*.5;
+      const end=Math.max(start+1,nextTop-vh*.88);
+      const progress=Math.max(0,Math.min(1,(scrollY-start)/(end-start)));
+      capabilityFocus.style.setProperty('--cap-focus',progress.toFixed(3));
+      const mix=(from,to)=>Math.round(from+(to-from)*progress);
+      capabilityFocus.style.setProperty('background',`rgb(${mix(247,134)} ${mix(251,178)} ${mix(255,220)})`,'important');
+    };
+    const requestCapabilityFocus=()=>{if(!capabilityFocusFrame)capabilityFocusFrame=requestAnimationFrame(updateCapabilityFocus)};
+    addEventListener('scroll',requestCapabilityFocus,{passive:true});
+    addEventListener('resize',requestCapabilityFocus,{passive:true});
+    updateCapabilityFocus();
+  }
   const mobile=qs('.mobile-nav'); const toggleMobile=(open)=>{mobile?.classList.toggle('open',open);document.body.classList.toggle('nav-open',open);qs('.menu-toggle')?.setAttribute('aria-expanded',String(open))};
   qs('.menu-toggle')?.addEventListener('click',()=>toggleMobile(true));qs('.mobile-close')?.addEventListener('click',()=>toggleMobile(false));
   qsa('.nav-trigger').forEach(btn=>btn.addEventListener('click',e=>{e.stopPropagation();const menu=btn.nextElementSibling;qsa('.mega.open').forEach(m=>m!==menu&&m.classList.remove('open'));menu?.classList.toggle('open');btn.setAttribute('aria-expanded',String(menu?.classList.contains('open')))}));

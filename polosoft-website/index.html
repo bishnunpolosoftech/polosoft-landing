@@ -95,7 +95,7 @@
     <main id="main">
         <section class="hero" aria-roledescription="carousel" aria-label="Polosoft capabilities" tabindex="0">
             <div class="container">
-                <article class="hero-slide active">
+                <article class="hero-slide" hidden>
                     <div class="hero-copy"><span class="eyebrow">Full-Stack Web Development</span>
                         <h1 data-word-reveal>Building High-Performance Web Platforms from Frontend to Backend</h1>
                         <p>From responsive interfaces and API development to databases and enterprise integrations,
@@ -112,7 +112,7 @@
                             class="hero-person-blend" aria-hidden="true"></span>
                     </div>
                 </article>
-                <article class="hero-slide">
+                <article class="hero-slide active">
                     <div class="hero-copy"><span class="eyebrow">AI-Powered Innovation</span>
                         <h1 data-word-reveal>Intelligent Solutions for a Smarter Business</h1>
                         <p>Harness artificial intelligence, machine learning and intelligent automation to transform
@@ -154,7 +154,7 @@
                     </div>
                 </article>
                 <div class="hero-controls"><button class="hero-arrow hero-prev" aria-label="Previous slide">←</button>
-                    <div class="hero-bars"><button class="hero-bar" aria-label="Show telecom slide"></button><button
+                    <div class="hero-bars"><button class="hero-bar" aria-label="Show telecom slide" hidden></button><button
                             class="hero-bar" aria-label="Show GIS slide"></button><button class="hero-bar"
                             aria-label="Show technology slide"></button><button class="hero-bar"
                             aria-label="Show engineering slide"></button></div><button class="hero-arrow hero-next"
@@ -235,7 +235,7 @@
                 </div>
             </div>
         </section>
-        <section class="section">
+        <section class="section capabilities-focus-section">
             <div class="container">
                 <div class="cap-intro reveal">
                     <header class="section-head"><span class="eyebrow">What we do</span>
@@ -251,43 +251,34 @@
                             src="assets/images/capability-global-network-reference-source.png" hidden alt=""><canvas
                             class="chroma-canvas cap-globe-canvas"></canvas></div>
                 </div>
-                <div class="capability-shell reveal">
-                    <div class="cap-tabs" role="tablist"><button class="cap-tab active" data-cap="telecom" role="tab"
-                            aria-selected="true"><i data-lucide="radio-tower"></i><span>Telecom</span></button><button
-                            class="cap-tab" data-cap="engineering" role="tab" aria-selected="false"><i
-                                data-lucide="settings"></i><span>Engineering</span></button><button class="cap-tab"
-                            data-cap="technology" role="tab" aria-selected="false"><i
-                                data-lucide="cpu"></i><span>Technology</span></button></div>
-                    <div class="cap-content">
-                        <h3>Telecom capabilities</h3>
-                        <p>Planning, field intelligence and detailed engineering for modern fibre and wireless network
-                            programs.</p>
-                        <ul class="service-list">
-                            <li><i data-lucide="radio-tower"></i><span>Telecom Network Engineering</span></li>
-                            <li><i data-lucide="map-pin"></i><span>Walk-outs and Field Data Collection</span></li>
-                            <li><i data-lucide="cable"></i><span>Fibre Engineering</span></li>
-                            <li><i data-lucide="utility-pole"></i><span>Pole Loading Analysis</span></li>
-                            <li><i data-lucide="wrench"></i><span>Make-Ready Engineering</span></li>
-                            <li><i data-lucide="network"></i><span>FTTH and FTTX Network Design</span></li>
-                            <li><i data-lucide="file-check"></i><span>Permitting</span></li>
-                            <li><i data-lucide="panels-top-left"></i><span>High-Level and Low-Level Design</span></li>
-                            <li><i data-lucide="hard-hat"></i><span>Construction Packages</span></li>
-                            <li><i data-lucide="scan-line"></i><span>Fibre Splicing and Testing</span></li>
-                        </ul><a class="btn btn-primary" href="telecom.html">View All Capabilities</a>
-                    </div>
-                    <div class="cap-art" aria-hidden="true">
-                        <div class="cap-art-copy"><strong>Connected. Intelligent. Scalable.</strong><span>Engineering
-                                and digital capability working as one.</span></div>
-                        <img class="chroma-source" src="assets/images/capability-telecom-platform-source.png" hidden
-                            alt=""><canvas class="chroma-canvas cap-platform-canvas cap-visual active"
-                            data-cap-visual="telecom"></canvas>
-                        <img class="chroma-source" src="assets/images/capability-intelligence-platform-source.png"
-                            hidden alt=""><canvas class="chroma-canvas cap-platform-canvas cap-visual"
-                            data-cap-visual="engineering"></canvas>
-                        <img class="chroma-source" src="assets/images/capability-technology-platform-source.png" hidden
-                            alt=""><canvas class="chroma-canvas cap-platform-canvas cap-visual"
-                            data-cap-visual="technology"></canvas>
-                    </div>
+                <div class="capability-spectrum reveal">
+                    <article class="capability-path capability-path-telecom" data-mark="01">
+                        <div class="capability-path-head">
+                            <span class="capability-path-icon"><i data-lucide="radio-tower"></i></span>
+                            <h3>Telecom capabilities</h3>
+                            <p>Planning, field intelligence and detailed engineering for modern fibre and wireless network programs.</p>
+                        </div>
+                        <ul><li><i data-lucide="radio-tower"></i>Telecom Network Engineering</li><li><i data-lucide="map-pin"></i>Walk-outs and Field Data Collection</li><li><i data-lucide="cable"></i>Fibre Engineering</li><li><i data-lucide="utility-pole"></i>Pole Loading Analysis</li><li><i data-lucide="wrench"></i>Make-Ready Engineering</li><li><i data-lucide="network"></i>FTTH and FTTX Network Design</li><li><i data-lucide="file-check"></i>Permitting</li><li><i data-lucide="panels-top-left"></i>High-Level and Low-Level Design</li><li><i data-lucide="hard-hat"></i>Construction Packages</li><li><i data-lucide="scan-line"></i>Fibre Splicing and Testing</li></ul>
+                        <a href="telecom.html">View All Capabilities <i data-lucide="arrow-up-right"></i></a>
+                    </article>
+                    <article class="capability-path capability-path-engineering" data-mark="02">
+                        <div class="capability-path-head">
+                            <span class="capability-path-icon"><i data-lucide="settings"></i></span>
+                            <h3>Engineering capabilities</h3>
+                            <p>Planning, field intelligence and detailed engineering for modern fibre and wireless network programs.</p>
+                        </div>
+                        <ul><li><i data-lucide="drafting-compass"></i>Engineering Design</li><li><i data-lucide="train-front"></i>Rail Engineering Solutions</li><li><i data-lucide="factory"></i>Industrial Engineering</li><li><i data-lucide="scan-line"></i>LiDAR Data Processing</li><li><i data-lucide="boxes"></i>Point Cloud Classification</li><li><i data-lucide="zap"></i>Powerline Classification</li><li><i data-lucide="map"></i>GIS Engineering and Mapping</li><li><i data-lucide="ruler"></i>CAD Engineering</li><li><i data-lucide="landmark"></i>Land Survey CAD Drafting</li><li><i data-lucide="heart-pulse"></i>Healthcare Engineering</li></ul>
+                        <a href="engineering.html">View All Capabilities <i data-lucide="arrow-up-right"></i></a>
+                    </article>
+                    <article class="capability-path capability-path-technology" data-mark="03">
+                        <div class="capability-path-head">
+                            <span class="capability-path-icon"><i data-lucide="cpu"></i></span>
+                            <h3>Technology capabilities</h3>
+                            <p>Planning, field intelligence and detailed engineering for modern fibre and wireless network programs.</p>
+                        </div>
+                        <ul><li><i data-lucide="bot"></i>AI and Automation</li><li><i data-lucide="shield-check"></i>Cybersecurity</li><li><i data-lucide="scan-eye"></i>Penetration Testing</li><li><i data-lucide="cloud-cog"></i>Cloud Management</li><li><i data-lucide="rocket"></i>MVP Development</li><li><i data-lucide="database"></i>ERP and CRM Solutions</li><li><i data-lucide="code-xml"></i>Python Development</li><li><i data-lucide="palette"></i>UI/UX Design</li><li><i data-lucide="smartphone"></i>Mobile Solutions</li><li><i data-lucide="panels-top-left"></i>Web Application Development</li><li><i data-lucide="plug"></i>API Integration</li></ul>
+                        <a href="technology.html">View All Capabilities <i data-lucide="arrow-up-right"></i></a>
+                    </article>
                 </div>
             </div>
         </section>
